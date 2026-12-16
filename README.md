@@ -3,7 +3,9 @@ Local Motion Planning Benchmark Suite
 
 [Инструкция участнику команды — как добавить метод и отправить его на сравнение](guide.md)
 
-[Multi-Step PPO для acados — алгоритм, результаты и запуск](docs/ppo/README.md)
+[GRPO для acados — алгоритм, результаты и запуск](docs/ppo/README.md) · [Презентация в PDF](presentation/static.pdf) · [HTML с анимациями](presentation/chapter.html)
+
+![Full MPC и GRPO во встречном потоке с десятью препятствиями](docs/ppo/oncoming.gif)
 
 This repository is meant to allow quick comparison between different
 local motion planning algorithms. Running and postprocessing is

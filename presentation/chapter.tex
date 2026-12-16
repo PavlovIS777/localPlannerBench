@@ -1,0 +1,30 @@
+% !TeX program = xelatex
+% Template https://github.com/avaniev/skoltech_thesis_presentation_template
+% Revision 199c060c3dc2da186ed5ccb758045396cc886026
+% Planned duration is 11 minutes. The course allows 12 minutes plus 3 for questions.
+% Sources are relative to planning2026_project unless otherwise indicated.
+% Hybrid_MPC_Revised_Proposal.pdf, 10 December 2026, pp. 1–3.
+% ../localPlannerBench (c670835), ../localPlannerBench-input-trial (c633683).
+% Replace each \prompt{...} with the corresponding slide content.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{booktabs,tikz}
+\usetikzlibrary{shapes.geometric}
+% Compatibility with older LaTeX kernels used by some MiKTeX installations.
+\ExplSyntaxOn
+\cs_if_exist:NF \tl_const:Ne { \cs_generate_variant:Nn \tl_const:Nn { Ne } }
+\ExplSyntaxOff
+\usepackage{animate}
+\usepackage{fontspec}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{DejaVu Sans}}
+\usepackage[logo=sklogo.png]{beamerskoltech}
+\setbeamerfont{title}{size=\LARGE}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamercolor{normal text}{fg=titlegray}
+\title{Selecting Moving Obstacles for Faster\\Model Predictive Control}
+\author{Team members}
+\institute{Skoltech}
+\date{Planning Algorithms in AI and Robotics}
+\newcommand{\prompt}[1]{\large\raggedright #1\par}
+\begin{document}
+\input{ppo}
+\end{document}

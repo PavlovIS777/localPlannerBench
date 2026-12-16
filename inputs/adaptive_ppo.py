@@ -1,4 +1,4 @@
-"""Multi-Step PPO (seed 42) for the fork's acados candidate hook."""
+"""GRPO (seed 42, 6000 training scenes) for the fork's acados candidate hook."""
 
 from pathlib import Path
 import numpy as np
