@@ -3,7 +3,7 @@ Local Motion Planning Benchmark Suite
 
 [Инструкция участнику команды — как добавить метод и отправить его на сравнение](guide.md)
 
-[GRPO для acados — алгоритм, результаты и запуск](docs/ppo/README.md) · [Презентация в PDF](presentation/static.pdf) · [HTML с анимациями](presentation/chapter.html)
+[GRPO-Guided SQP для acados — алгоритм, результаты и запуск](docs/ppo/README.md) · [Презентация в PDF](presentation/static.pdf) · [HTML с анимациями](presentation/chapter.html)
 
 ![Full MPC и GRPO во встречном потоке с десятью препятствиями](docs/ppo/oncoming.gif)
 

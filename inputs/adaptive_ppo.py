@@ -1,4 +1,4 @@
-"""GRPO (seed 42, 6000 training scenes) for the fork's acados candidate hook."""
+"""GRPO-Guided SQP (seed 42, 6000 training scenes) for the fork's acados candidate hook."""
 
 from pathlib import Path
 import numpy as np

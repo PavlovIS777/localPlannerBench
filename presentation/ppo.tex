@@ -67,7 +67,7 @@ Eight failed plans consumed \textcolor{brick}{\textbf{25.7\%}} of all SQP iterat
 \end{columns}
 \end{frame}
 
-\begin{frame}{Control plan and step selection with GRPO}
+\begin{frame}{GRPO-Guided SQP}
 \begin{columns}[onlytextwidth,c]
 \begin{column}{.47\linewidth}
 \raggedright
@@ -162,17 +162,17 @@ $\displaystyle \mathcal L=-\mathbb E_{i,t}\!\left[\min(\rho_{it} A_i,\,
 \begin{frame}{Controller performance on 500 validation scenes}
 \centering
 \large\textcolor{navy}{\textbf{Full MPC  412/500}}\qquad
-\textcolor{sea}{\textbf{MPC + GRPO  493/500}}
+\textcolor{sea}{\textbf{GRPO-Guided SQP  493/500}}
 \par\bigskip
-\small\renewcommand{\arraystretch}{1.35}
+\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.35}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
 Controller & Failures & Hits & Misses & SQP/update & Mean (ms) & Avg. p95 (ms)\\
 \midrule
 Full MPC & 85 & 0 & 3 & 1.761 & 1.69 & 19.12\\
-MPC + GRPO & \textbf{3} & \textcolor{brick}{\textbf{4}} & 0 & \textbf{0.527} & \textbf{0.52} & \textbf{1.47}\\
+GRPO-Guided SQP & \textbf{3} & \textcolor{brick}{\textbf{4}} & 0 & \textbf{0.527} & \textbf{0.52} & \textbf{1.47}\\
 \bottomrule
 \end{tabular*}
 \par\bigskip
-\small The GRPO controller used 70\% fewer SQP iterations per update.
+\small GRPO-Guided SQP used 70\% fewer SQP iterations per update.
 \end{frame}
